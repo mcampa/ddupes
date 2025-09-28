@@ -1,0 +1,2 @@
+# No external dependencies required - uses only Python standard library
+# The script uses: argparse, fnmatch, os, sys, time, pathlib, collections, hashlib, concurrent.futures
