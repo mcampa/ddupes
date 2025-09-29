@@ -12,7 +12,7 @@ p = argparse.ArgumentParser(
 p.add_argument("roots", nargs="+", help="Root directories to scan")
 p.add_argument(
     "--exclude",
-    default="@eaDir:._*:Thumbs.db:.Trash-*:.Spotlight-V100:*venv*:*SOFTWARE*",
+    default="@eaDir:._*:Thumbs.db:.Trash-*:.Spotlight-V100:*venv*",
     help="Colon-separated glob patterns to exclude (match on names and paths)",
 )
 p.add_argument(
